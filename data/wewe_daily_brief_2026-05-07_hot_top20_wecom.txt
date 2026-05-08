@@ -1,0 +1,112 @@
+【AI芯片产业情报｜2026-05-07】
+
+一、AI芯片 / 半导体核心（7条）
+
+亚洲将新增64座晶圆厂
+来源：半导体行业联盟；芯视点
+链接：https://mp.weixin.qq.com/s/P69phgnX2oAEyZ3Jy14iPg
+
+覆铜板交期大增，缺货严重
+来源：半导体行业观察
+摘要：随着覆铜板行业向高利润、高附加值产品转型,即使是一些通用基
+链接：https://mp.weixin.qq.com/s/qSO80iGq2caVwbphRlREuA
+
+又一个HBM杀手，曝光！
+来源：半导体行业观察
+摘要：但两者并不是同一个概念.HBM 本质上是一种面向AI、高性能计算
+链接：https://mp.weixin.qq.com/s/YxG8uB4mnp9LGsaJ_fsgxA
+
+黄仁勋，投资材料界“台积电”
+来源：半导体行业联盟
+摘要：受此影响,美股半导体板块集体大涨.英伟达、康宁股价同步上;...业界称其为材料界台积电,是全球高端特种材料的标杆龙头.康宁
+链接：https://mp.weixin.qq.com/s/z9QH0hyrnJEOJgF0Mf2CEA
+
+为了连接更多XPU，芯片巨头罕见联手
+来源：半导体行业观察
+摘要：为了提高速度和效率,OpenAI 与 AMD、博通、英特尔、微软和英伟达合作开发了 MRC(多路径可靠连接 ):一种新型协议,可提升
+链接：https://mp.weixin.qq.com/s/S_WHpFbT_ZOjmkVY0qvvlw
+
+突发，马斯克xAI解散了！22万张GPU忍痛全给Claude
+来源：DataFunTalk
+摘要：xAI 没了.就在刚刚,马斯克官宣:xAI 直接解散,并入SpaceXAI,...1全部算力,22万块 GPU,300+兆瓦计算能力,几天内上线 Claude
+链接：https://mp.weixin.qq.com/s/p3nTHSGksSMLmCjB2bjWZg
+
+Arm自研CPU，销量大增100%
+来源：芯视点
+摘要：也预测,到 2031 年,Arm 通过出售其知识产权获得的年收入将翻一番,达到 100 亿美元,其中大部分将来自数据中心产品.该公司最
+链接：https://mp.weixin.qq.com/s/yZ_he_uHdnJ6m0P45bpJMA
+
+二、AI Infra / 算力基础设施（3条）
+
+以 NoETL 指标语义层为核心：打造可信、智能的 Data Agent 产品实践
+来源：DataFunTalk
+摘要：Data Agent 不再是空中楼阁,而是真正可信且智能的业务伙伴呢...以指标语义层构建智能基座3.Aloudata Agent:普惠、有深度、可
+链接：https://mp.weixin.qq.com/s/myTjw_t6EOLqmf2opc7OoA
+
+浪潮发电，海水制冷：新一代AI算力中心在海上诞生
+来源：DeepTech深科技
+摘要：AI 算力搬到海上,用海浪发电、海水冷却,再把计算结果经卫星传回陆地.他们卖的不只是概念.低调运作近十年后,Panthalassa 即
+链接：https://mp.weixin.qq.com/s/j2SpjlpFytpfz3vFVx11PA
+
+万亿市场起飞！国内算力租赁行业发展趋势之深度洞察！2026
+来源：AI云原生智能算力架构
+摘要：2026年中国 AI 发展趋势前瞻!全球通用智能体竞争深度洞察!
+链接：https://mp.weixin.qq.com/s/LKcPkQZyHWLQ3UoUQp43Ow
+
+三、AI算法 / 大模型（3条）
+
+蚂蚁集团发布LLaDA2.0-Uni | 扩散一统多模态，8步出图快到离谱
+来源：AIWalker
+链接：https://mp.weixin.qq.com/s/9sjakeBSyHQZsqDCs37NiA
+
+52k star，北大内疯传《大学生CS自救指南》免费分享
+来源：深度学习与NLP
+摘要：介绍分享一位北大学弟总结的“ CS 自学指南 ”——一份自学式 CS 培养方案.截至目前,该指南已经获得了52.9k的 star.这份自学方
+链接：https://mp.weixin.qq.com/s/I5gBpjjN65s-7iOxcnDd2w
+
+一文详解，模型压缩四剑客：量化、剪枝、蒸馏、二值化！
+来源：江大白
+摘要：对比量化、剪枝、蒸馏和二值化这四大压缩 “ 剑客 ”的原理、效果...作者介绍江大白,工业AI实战派CTO,安生智联联合创始人,专注
+链接：https://mp.weixin.qq.com/s/aj5iBTb3TG4zctTML1O6rA
+
+四、AI应用 / Agent / 下游（2条）
+
+白宫紧急成立AI监管小组，全球AI权力格局正在重构
+来源：调研纪要精选
+摘要：14:26:白宫宣布紧急成立 AI 监管小组 5 月 6 日 15:30:科技媒体发布＂芯片巨头暴涨背后:科技巨头'圈地' 全球 AI 算力＂深度分析48
+链接：https://mp.weixin.qq.com/s/UcIgPvpuTJ_C7KBXy60Ozg
+
+人形机器人交付元年，行业从卷模型转向拼数据
+来源：DeepTech深科技
+摘要：去年比模型,今年比数据步入 2026 年,具身智能的行业叙事发生了变换.最直观的体现,在于全球权威机构对“ 人形机器人数据 ”地
+链接：https://mp.weixin.qq.com/s/BPraspOyo2z-ebK5y87kBA
+
+五、光互连 / 光计算 / 光模块（2条）
+
+光收发器，成为新瓶颈
+来源：半导体行业观察
+摘要：光收发器行业已进入一个新阶段.多年来,市场主要受电信周期、...供应链瓶颈正成为行业的主要制约因素问题在于,供应链的设计并
+链接：https://mp.weixin.qq.com/s/xYmMfBlYbDZTQtEpXWqcuQ
+
+英伟达与康宁宣布长期合作 美国光连接产能将提升10倍
+来源：讯石光通讯
+摘要：新闻导读 NVIDIA与Corning 达成多年期合作,Corning将把美国光连接产能提升10倍,新建三座工厂,创造超3000个高薪岗位,以大规
+链接：https://mp.weixin.qq.com/s/Dbx0fzuBYdLwyIykQVTSGg
+
+六、会议 / 报告 / 活动资讯（2条）
+
+Lumentum财报​会议解读：供应仍大幅落后于需求
+来源：讯石光通讯
+摘要：Lumentum Investor Presentation二、供需严重失衡,缺口超30%尽...公司供应仍然严重落后于需求.他说:“我们远远无法满足需求
+链接：https://mp.weixin.qq.com/s/x98zfmuC6ysRhDDwWakjgA
+
+【苏州+杭州】国产测试技术与AI赋能大会！
+来源：半导体行业联盟
+链接：https://mp.weixin.qq.com/s/sZeZipOxKP0UzhTb2QXRVA
+
+七、其他（1条）
+
+Nature Sensors：感算一体，传感端完成高光谱特征压缩
+来源：感存算一体
+摘要：Katehi团队2026年5月5日发表的一篇 Nature Sensors 论文:...如何在像素层面直接完成任务相关的光谱压缩,让传感器只输出对
+链接：https://mp.weixin.qq.com/s/r1ZRheoG1lRDteoeZIXkTA

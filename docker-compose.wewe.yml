@@ -1,0 +1,15 @@
+services:
+  wewe-rss:
+    image: cooderl/wewe-rss-sqlite:latest
+    container_name: wewe-rss
+    ports:
+      - "4000:4000"
+    environment:
+      DATABASE_TYPE: sqlite
+      AUTH_CODE: "123567"
+      SERVER_ORIGIN_URL: "http://127.0.0.1:4000"
+      MAX_REQUEST_PER_MINUTE: "60"
+      UPDATE_DELAY_TIME: "60s"
+    volumes:
+      - ./wewe-rss-data:/app/data
+    restart: unless-stopped
